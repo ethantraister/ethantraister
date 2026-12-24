@@ -14,7 +14,7 @@ First-year at Dartmouth (Class of 2030), studying physics and electrical enginee
 **Projects**
 
 - [**gulf-tanker-ais**](https://github.com/ethantraister/gulf-tanker-ais): 913 days of ship-tracking data. Tanker calls at loading berths, found from the data alone, track official U.S. crude exports on held-out data (r = 0.53). Simple tanker activity doesn't predict oil prices, and the repo shows those nulls too.
-- [**foco-social**](https://github.com/ethantraister/foco-social): an iPhone app for Dartmouth students to see which friends are at the dining hall. SwiftUI + Supabase/PostgreSQL, with privacy enforced by row-level security.
+- [**dartdine**](https://github.com/ethantraister/dartdine): Dart Dine, an iPhone app for Dartmouth students to see which friends are at the dining hall and what's on the menu. SwiftUI + Supabase/PostgreSQL, with privacy enforced by row-level security. In public beta on TestFlight; [dartdine.com](https://dartdine.com).
 
 Python · SQL · R · MATLAB · Swift · Bash
 
